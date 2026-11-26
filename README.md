@@ -11,7 +11,7 @@ Setiap lab berisi: tujuan, diagram arsitektur, langkah-langkah dengan screenshot
 | No | Lab | Layanan utama | Status |
 | --- | --- | --- | --- |
 | 000 | [Pembuatan & pengamanan akun AWS](lab-000-account-setup) | AWS Account, Free plan, MFA | ✅ |
-| 001 | [A Single EC2 Instance](lab-001) | EC2, Security Group, Key Pair | ⬜ |
+| 001 | [A Single EC2 Instance](lab-001) | EC2, Security Group, Key Pair | ✅ |
 | 002 | [EC2 di Private Subnet + Bastion Host](lab-002) | VPC, Subnet, Internet Gateway, Route Table | ⬜ |
 | 003 | [Private Subnet + Bastion Host + NAT Gateway](lab-003) | NAT Gateway, Elastic IP | ⬜ |
 | 004 | [Private Subnet + Bastion Host + NAT Instance](lab-004) | NAT Instance | ⬜ |
