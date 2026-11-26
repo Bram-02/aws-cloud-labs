@@ -1,0 +1,14 @@
+# Kunci & kredensial: JANGAN pernah di-commit
+*.pem
+*.ppk
+*.key
+credentials
+credentials.csv
+*accessKeys*.csv
+.aws/
+.env
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
