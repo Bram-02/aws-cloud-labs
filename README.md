@@ -15,7 +15,7 @@ Setiap lab berisi: tujuan, diagram arsitektur, langkah-langkah dengan screenshot
 | 002 | [EC2 di Private Subnet + Bastion Host](lab-002) | VPC, Subnet, Internet Gateway, Route Table | ✅ |
 | 003 | [Private Subnet + Bastion Host + NAT Gateway](lab-003) | NAT Gateway, Elastic IP | ✅ |
 | 004 | [Private Subnet + Bastion Host + NAT Instance](lab-004) | NAT Instance | ✅ |
-| 005 | [HTTP Load Balancer](lab-005) | Application Load Balancer | ⬜ |
+| 005 | [HTTP Load Balancer](lab-005) | Application Load Balancer | ✅ |
 | 006 | [Simple EC2 Auto Scaling](lab-006) | Auto Scaling, Launch Template, CloudWatch | ⬜ |
 | 007 | [Auto Scaling + Load Balancing](lab-007) | Auto Scaling, ALB | ⬜ |
 | 008 | [Secure Auto Scaling + Load Balancing](lab-008) | Private Subnet, NAT Gateway, Security Group | ⬜ |

@@ -1,7 +1,5 @@
 #!/bin/bash
-yum update -y
-yum install httpd -y
-systemctl enable httpd
-systemctl start httpd
-cd /var/www/html
-echo "This is INSTANCE ${HOSTNAME}" > index.html
+# User data untuk Amazon Linux 2023 (pengganti versi yum / Amazon Linux 2 di panduan asli)
+dnf install -y httpd
+systemctl enable --now httpd
+echo "This is INSTANCE $(hostname)" > /var/www/html/index.html
