@@ -18,7 +18,7 @@ Setiap lab berisi: tujuan, diagram arsitektur, langkah-langkah dengan screenshot
 | 005 | [HTTP Load Balancer](lab-005) | Application Load Balancer | ✅ |
 | 006 | [Simple EC2 Auto Scaling](lab-006) | Auto Scaling, Launch Template, CloudWatch | ✅ |
 | 007 | [Auto Scaling + Load Balancing](lab-007) | Auto Scaling, ALB | ✅ |
-| 008 | [Secure Auto Scaling + Load Balancing](lab-008) | Private Subnet, NAT Gateway, Security Group | ⬜ |
+| 008 | [Secure Auto Scaling + Load Balancing](lab-008) | Private Subnet, NAT Gateway, Security Group | ✅ |
 | 009 | [Standalone RDS MySQL](lab-009) | RDS MySQL, phpMyAdmin | ⬜ |
 | 010 | [RDS dengan Standby (Multi-AZ)](lab-010) | RDS Multi-AZ, failover | ⬜ |
 | 011 | [RDS dengan Read Replica](lab-011) | RDS Read Replica | ⬜ |

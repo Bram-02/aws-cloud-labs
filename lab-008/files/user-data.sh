@@ -1,9 +1,5 @@
 #!/bin/bash
-yum update -y
-amazon-linux-extras install epel -y
-yum install stress -y
-yum install httpd -y
-systemctl enable httpd
-systemctl start httpd
-cd /var/www/html
-echo "This is INSTANCE ${HOSTNAME}" > index.html
+# User data untuk Amazon Linux 2023 (pengganti versi yum / amazon-linux-extras / epel di panduan asli)
+dnf install -y httpd stress-ng
+systemctl enable --now httpd
+echo "This is INSTANCE $(hostname)" > /var/www/html/index.html
