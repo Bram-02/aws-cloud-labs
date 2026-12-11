@@ -1,18 +1,21 @@
 {
-  "Id": "Policy1592941824972",
-  "Version": "2026-03-18",
+  "Version": "2012-10-17",
+  "Id": "Lab015Policy",
   "Statement": [
     {
-      "Sid": "Stmt1592941812409",
-      "Action": "s3:*",
+      "Sid": "DenyJikaBukanDariIPLaptop",
       "Effect": "Deny",
-      "Resource": "arn:aws:s3:::lab015-bucket",
+      "Principal": "*",
+      "Action": "s3:*",
+      "Resource": [
+        "arn:aws:s3:::lab015-bram-43324002",
+        "arn:aws:s3:::lab015-bram-43324002/*"
+      ],
       "Condition": {
         "NotIpAddress": {
-          "aws:SourceIp": "<YOUR IP>/32"
+          "aws:SourceIp": "<IP-PUBLIK-LAPTOP>/32"
         }
-      },
-      "Principal": "*"
+      }
     }
   ]
 }

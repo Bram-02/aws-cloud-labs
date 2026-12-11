@@ -25,7 +25,7 @@ Setiap lab berisi: tujuan, diagram arsitektur, langkah-langkah dengan screenshot
 | 012 | [Simple DynamoDB](lab-012) | DynamoDB | ✅ |
 | 013 | [S3 Bucket via AWS CLI](lab-013) | S3, AWS CLI, IAM Access Key | ✅ |
 | 014 | [S3 via Gateway Endpoint](lab-014) | S3, VPC Endpoint | ✅ |
-| 015 | [S3 + Resource-based Policy](lab-015) | S3 Bucket Policy | ⬜ |
+| 015 | [S3 + Resource-based Policy](lab-015) | S3 Bucket Policy | ✅ |
 | 016 | [Memindahkan EBS Volume antar EC2](lab-016) | EBS | ⬜ |
 | 017 | [Snapshot EBS Volume](lab-017) | EBS Snapshot | ⬜ |
 | 018 | [NFS File System via EFS](lab-018) | EFS | ⬜ |
