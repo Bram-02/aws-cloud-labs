@@ -23,7 +23,7 @@ Setiap lab berisi: tujuan, diagram arsitektur, langkah-langkah dengan screenshot
 | 010 | [RDS dengan Standby (Multi-AZ)](lab-010) | RDS Multi-AZ, failover | ⏸️ |
 | 011 | [RDS dengan Read Replica](lab-011) | RDS Read Replica | ⏸️ |
 | 012 | [Simple DynamoDB](lab-012) | DynamoDB | ✅ |
-| 013 | [S3 Bucket via AWS CLI](lab-013) | S3, AWS CLI, IAM Access Key | ⬜ |
+| 013 | [S3 Bucket via AWS CLI](lab-013) | S3, AWS CLI, IAM Access Key | ✅ |
 | 014 | [S3 via Gateway Endpoint](lab-014) | S3, VPC Endpoint | ⬜ |
 | 015 | [S3 + Resource-based Policy](lab-015) | S3 Bucket Policy | ⬜ |
 | 016 | [Memindahkan EBS Volume antar EC2](lab-016) | EBS | ⬜ |
