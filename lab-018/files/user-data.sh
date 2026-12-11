@@ -1,3 +1,3 @@
 #!/bin/bash
-yum update -y
-yum install -y amazon-efs-utils
+# User data untuk Amazon Linux 2023 (pengganti versi yum di panduan asli)
+dnf install -y amazon-efs-utils
