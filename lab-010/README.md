@@ -1,6 +1,8 @@
 # Lab-010 — RDS dengan Standby (Multi-AZ)
 
-Tingkat kesulitan: _(isi)_ · Tanggal: _(isi)_ · Status: ⬜ belum dikerjakan
+Tingkat kesulitan: 2 · Status: ⏸️ ditunda
+
+> **Catatan:** lab ini membutuhkan template *Dev/Test* dan fitur RDS yang tidak tersedia di **AWS Free plan** (pada Lab-009 opsi Multi-AZ dan Dev/Test tampil nonaktif). Lab akan dikerjakan bila akun di-upgrade ke Paid plan.
 
 ## Tujuan
 _(diisi saat lab dikerjakan)_
