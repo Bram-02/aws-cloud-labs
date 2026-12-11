@@ -56,7 +56,7 @@ _Gambar 6. aws --version: aws-cli/2.43.7._
 
 ### Step 3 — IAM user dan access key
 
-Lab dikerjakan dengan akun root, jadi access key **tidak** dibuat untuk root. Sebagai gantinya dibuat IAM user **`lab013-user`** tanpa akses console, dengan policy `AmazonS3FullAccess`, lalu access key dengan use case *Command Line Interface*.
+Login konsole memakai role `AccountFullAccessRole` (project account AWS, masuk lewat Google) yang berakses penuh, jadi access key **tidak** dibuat untuk identitas itu. Sebagai gantinya dibuat IAM user **`lab013-user`** tanpa akses console, dengan policy `AmazonS3FullAccess`, lalu access key dengan use case *Command Line Interface*.
 
 ![lab-013-scrn-07](images/lab-013-scrn-07.png)
 _Gambar 7. IAM user lab013-user (policy AmazonS3FullAccess) dibuat._
@@ -111,7 +111,7 @@ _Gambar 13. Console S3 menampilkan Objects (3) hasil upload dari CLI._
 
 | Uji | Hasil | Arti |
 | --- | --- | --- |
-| `aws sts get-caller-identity` | ✅ `user/lab013-user` | CLI memakai IAM user, bukan root |
+| `aws sts get-caller-identity` | ✅ `user/lab013-user` | CLI memakai IAM user khusus, bukan identitas konsole berakses penuh |
 | `aws s3 ls` | ✅ bucket terlihat | Kredensial dan region benar |
 | `aws s3 cp` (upload) | ✅ 3 objek, termasuk `folder1/file3.txt` | Upload dari laptop berhasil; "folder" = prefix key |
 | `aws s3 cp` (download) | ✅ isi `file1-copied-back.txt` = file asli | Download dari S3 berhasil |
@@ -153,7 +153,7 @@ _Gambar 20. IAM user lab013-user dihapus: IAM users (0)._
 | Kendala | Penyebab | Solusi |
 | --- | --- | --- |
 | Nama `lab013-bucket` dari panduan | Nama bucket unik global, kemungkinan sudah dipakai | Pakai `lab013-bram-43324002` |
-| Access key untuk "user sendiri" | Akun dipakai sebagai root | IAM user khusus `lab013-user` |
+| Access key untuk "user sendiri" | Identitas konsole berakses penuh (`AccountFullAccessRole`) | IAM user khusus `lab013-user` |
 | `aws configure` menampilkan secret key saat diketik | Input CLI tidak disamarkan | Tidak di-screenshot; verifikasi dengan `aws configure list` |
 | Muncul tawaran konfigurasi AWS MCP untuk agen AI | Fitur baru AWS CLI | Tidak dipilih (hapus centang Gemini CLI) |
 | Pencarian "console S3" membuka S3 Glacier | Kata kunci pencarian kurang tepat | Cari "S3" saja |

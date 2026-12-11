@@ -15,7 +15,7 @@ Laptop (NoSQL Workbench)
    ▼
 DynamoDB API (ap-southeast-2)  ──►  tabel lab012  (partition key: id / Number)
    ▲
-Console AWS (root)  ── create table, create item, verifikasi
+Console AWS (AccountFullAccessRole)  ── create table, create item, verifikasi
 ```
 
 ## Dasar Teori Singkat
@@ -58,7 +58,7 @@ _Gambar 7. Scan lab012 di console: 2 item._
 
 ### Step 2 — IAM user khusus dan access key
 
-Panduan dosen meminta access key untuk user sendiri. Karena lab dikerjakan dengan akun **root**, membuat access key root sangat berisiko (akses penuh ke seluruh akun). Sebagai gantinya dibuat IAM user **`lab012-user`** tanpa akses console, hanya dengan policy **AmazonDynamoDBFullAccess** (*least privilege*), lalu access key dibuat untuk user itu. File CSV disimpan di luar folder repo dan pola `*accessKeys*.csv` sudah ada di `.gitignore`.
+Panduan dosen meminta access key untuk user sendiri. Login konsole akun ini (project account AWS, masuk lewat Google) memakai role **`AccountFullAccessRole`** yang punya akses penuh ke seluruh akun, dan role tidak bisa punya access key permanen. Selain itu, memberi access key jangka panjang dengan akses penuh sangat berisiko. Sebagai gantinya dibuat IAM user **`lab012-user`** tanpa akses console, hanya dengan policy **AmazonDynamoDBFullAccess** (*least privilege*), lalu access key dibuat untuk user itu. File CSV disimpan di luar folder repo dan pola `*accessKeys*.csv` sudah ada di `.gitignore`.
 
 ![lab-012-scrn-08](images/lab-012-scrn-08.png)
 _Gambar 8. IAM: membuat user lab012-user (tanpa akses console)._
@@ -159,7 +159,7 @@ _Gambar 30. File CSV access key dihapus dari laptop._
 
 | Kendala | Penyebab | Solusi |
 | --- | --- | --- |
-| Panduan meminta access key untuk "user sendiri" | Akun dipakai sebagai root; access key root berbahaya | Buat IAM user khusus `lab012-user` dengan policy DynamoDB saja |
+| Panduan meminta access key untuk "user sendiri" | Identitas konsole adalah role berakses penuh (`AccountFullAccessRole`); access key berakses penuh berbahaya | Buat IAM user khusus `lab012-user` dengan policy DynamoDB saja |
 | Menu *Operation builder* di halaman awal tidak bisa diklik | Halaman awal hanya penjelasan | Klik **Launch** pada Amazon DynamoDB, lalu *Add connection* |
 | Form Update item tidak menampilkan kolom isian | Perlu menambah baris ekspresi | Pilih **Set**, klik ⊕, isi attribute, operator `=`, type String, value |
 | Delete table dari Workbench dibatalkan | Dialog konfirmasi tertutup / nama tidak cocok | Hapus tabel dari console AWS |

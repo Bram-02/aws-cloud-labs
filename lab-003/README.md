@@ -232,7 +232,7 @@ _Gambar 36. VPC lab-003 dan 5 resource terkait dihapus; tersisa default VPC._
 | --- | --- | --- |
 | Elastic IP: *"Cannot be released with association IDs"* | NAT masih berstatus Deleting, jadi IP masih terpasang | Tunggu NAT **Deleted** (1–3 menit), lalu release |
 | SSH ke bastion terputus setelah lama diam | Sesi SSH idle | Masuk ulang `ssh -A …`, lalu `ssh <private-ip>` |
-| Login Console salah halaman (IAM user sign in) | Akun dibuat sebagai root via Google | Pilih login **Google** dengan akun Google yang benar |
+| Login Console salah halaman (IAM user sign in) | Akun dibuat sebagai project account AWS dengan login Google | Pilih login **Google** dengan akun Google yang benar |
 | Panduan memakai `ssh-add -K` | Opsi khusus macOS | Windows: `Start-Service ssh-agent` (admin), lalu `ssh-add` |
 
 ## Kesimpulan
